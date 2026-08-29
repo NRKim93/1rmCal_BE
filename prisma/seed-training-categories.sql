@@ -57,7 +57,29 @@ VALUES
     ('LYINGLEGCURL',      '라잉 레그 컬',           'MACHINE',     'LOWER', 'HAMSTRINGS'),
     ('SEATEDLEGCURL',     '시티드 레그 컬',         'MACHINE',     'LOWER', 'HAMSTRINGS'),
     ('CALFRAISE',         '카프 레이즈',            'MACHINE',     'LOWER', 'CALVES'),
-    ('STANDINGCALFRAISE', '스탠딩 카프 레이즈',    'MACHINE',     'LOWER', 'CALVES')
+    ('STANDINGCALFRAISE', '스탠딩 카프 레이즈',    'MACHINE',     'LOWER', 'CALVES'),
+
+    -- 맨몸 운동
+    ('PUSHUP',            '푸시업',                'BODY_WEIGHT', 'UPPER', 'CHEST'),
+    ('DIP',               '딥스',                  'BODY_WEIGHT', 'UPPER', 'CHEST'),
+    ('PULLUP',            '풀업',                  'BODY_WEIGHT', 'UPPER', 'UPPER_BACK'),
+    ('CHINUP',            '친업',                  'BODY_WEIGHT', 'UPPER', 'UPPER_BACK'),
+    ('INVERTEDROW',       '인버티드 로우',         'BODY_WEIGHT', 'UPPER', 'UPPER_BACK'),
+    ('PIKEPUSHUP',        '파이크 푸시업',         'BODY_WEIGHT', 'UPPER', 'DELTOID'),
+    ('HANDSTANDPUSHUP',   '핸드스탠드 푸시업',     'BODY_WEIGHT', 'UPPER', 'DELTOID'),
+    ('BODYWEIGHTTRICEPSDIP', '맨몸 트라이셉스 딥', 'BODY_WEIGHT', 'UPPER', 'TRICEPS'),
+    ('BODYWEIGHTBICEPSCURL', '맨몸 바이셉스 컬',   'BODY_WEIGHT', 'UPPER', 'BICEPS'),
+    ('BODYWEIGHTSQUAT',   '맨몸 스쿼트',           'BODY_WEIGHT', 'LOWER', 'QUADS'),
+    ('BODYWEIGHTLUNGE',   '맨몸 런지',             'BODY_WEIGHT', 'LOWER', 'QUADS'),
+    ('STEPUP',            '스텝업',                'BODY_WEIGHT', 'LOWER', 'QUADS'),
+    ('SINGLELEGSQUAT',    '싱글 레그 스쿼트',      'BODY_WEIGHT', 'LOWER', 'QUADS'),
+    ('NORDICHAMSTRINGCURL', '노르딕 햄스트링 컬',  'BODY_WEIGHT', 'LOWER', 'HAMSTRINGS'),
+    ('GLUTEBRIDGE',       '글루트 브리지',         'BODY_WEIGHT', 'LOWER', 'GLUTES'),
+    ('SINGLELEGGLUTEBRIDGE', '싱글 레그 글루트 브리지', 'BODY_WEIGHT', 'LOWER', 'GLUTES'),
+    ('BODYWEIGHTCALFRAISE', '맨몸 카프 레이즈',    'BODY_WEIGHT', 'LOWER', 'CALVES'),
+    ('PLANK',             '플랭크',                'BODY_WEIGHT', 'UPPER', 'CORE'),
+    ('CRUNCH',            '크런치',                'BODY_WEIGHT', 'UPPER', 'CORE'),
+    ('HANGINGLEGRAISE',   '행잉 레그 레이즈',      'BODY_WEIGHT', 'LOWER', 'CORE')
 ON DUPLICATE KEY UPDATE
     `training_display_name` = VALUES(`training_display_name`),
     `training_type` = VALUES(`training_type`),
