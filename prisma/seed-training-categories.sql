@@ -79,7 +79,26 @@ VALUES
     ('BODYWEIGHTCALFRAISE', '맨몸 카프 레이즈',    'BODY_WEIGHT', 'LOWER', 'CALVES'),
     ('PLANK',             '플랭크',                'BODY_WEIGHT', 'UPPER', 'CORE'),
     ('CRUNCH',            '크런치',                'BODY_WEIGHT', 'UPPER', 'CORE'),
-    ('HANGINGLEGRAISE',   '행잉 레그 레이즈',      'BODY_WEIGHT', 'LOWER', 'CORE')
+    ('HANGINGLEGRAISE',   '행잉 레그 레이즈',      'BODY_WEIGHT', 'LOWER', 'CORE'),
+
+    -- 최근 헬스장에서 많이 사용하는 머신 및 플레이트 로드 운동
+    ('VIKINGPRESS',       '바이킹 프레스',         'MACHINE',     'UPPER', 'DELTOID'),
+    ('REARPULLDOWN',      '리어 풀다운',           'MACHINE',     'UPPER', 'UPPER_BACK'),
+    ('PLATELOADEDLATPULLDOWN', '플레이트 로드 랫 풀다운', 'MACHINE', 'UPPER', 'UPPER_BACK'),
+    ('ISOLATERALROW',     '아이소 레터럴 로우',    'MACHINE',     'UPPER', 'UPPER_BACK'),
+    ('CHESTSUPPORTEDROW', '체스트 서포티드 로우',  'MACHINE',     'UPPER', 'UPPER_BACK'),
+    ('HIGHROW',           '하이 로우',              'MACHINE',     'UPPER', 'UPPER_BACK'),
+    ('CONVERGINGCHESTPRESS', '컨버징 체스트프레스', 'MACHINE',    'UPPER', 'CHEST'),
+    ('INCLINEPLATELOADEDPRESS', '인클라인 플레이트 로드 프레스', 'MACHINE', 'UPPER', 'CHEST'),
+    ('MACHINEHIGHINCLINEPRESS', '머신 하이 인클라인 프레스', 'MACHINE', 'UPPER', 'CHEST'),
+    ('MACHINEPREACHERCURL', '머신 프리처 컬',      'MACHINE',     'UPPER', 'BICEPS'),
+    ('SINGLEARMTRICEPSEXTENSION', '싱글 암 트라이셉스 익스텐션', 'MACHINE', 'UPPER', 'TRICEPS'),
+    ('PENDULUMSQUAT',     '펜듈럼 스쿼트',         'MACHINE',     'LOWER', 'QUADS'),
+    ('BELTSQUAT',         '벨트 스쿼트',           'MACHINE',     'LOWER', 'QUADS'),
+    ('GLUTEDRIVE',        '글루트 드라이브',       'MACHINE',     'LOWER', 'GLUTES'),
+    ('HIPABDUCTION',      '힙 어브덕션',           'MACHINE',     'LOWER', 'GLUTES'),
+    ('HIPADDUCTION',      '힙 어덕션',             'MACHINE',     'LOWER', 'ADDUCTORS'),
+    ('SEATEDCALFRAISE',   '시티드 카프 레이즈',    'MACHINE',     'LOWER', 'CALVES')
 ON DUPLICATE KEY UPDATE
     `training_display_name` = VALUES(`training_display_name`),
     `training_type` = VALUES(`training_type`),
