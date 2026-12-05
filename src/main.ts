@@ -12,7 +12,7 @@ async function bootstrap() {
   .setDescription('The Gym 어플리케이션에서 이용하는 API 목록 입니다.')
   .setVersion('1.0.0')
   .addServer('http://localhost:3001/', 'Local environment')
-  .addServer('https://dgym.shop/', 'Production')
+  .addServer(process.env.SWAGGER_SERVER_URL ?? 'http://localhost:3001/', 'Production')
   .build(); 
 
   const document = SwaggerModule.createDocument(app, options);
